@@ -1,0 +1,37 @@
+Inline CSS
+===========
+
+style = {{width:"40%",height:"40%"}}
+
+Conditinal Css styling
+=======================
+
+ClassName ={`rating ${rating >= 8 ?"superhit":"flop"}`)
+
+
+how to use custom css property 
+==============================
+:root {
+  --primary-color: #1e90ff;
+}
+
+button {
+  color: var(--primary-color);
+}
+
+If the variable is not defined, you can give a default:
+
+color: var(--primary-color, black);
+
+To use css as object
+====================
+import styles from './netflix.module.css'
+
+First you need to make the css with like Netflix.css as Netflix.module.css
+using module it will create unique css
+ex: classname = "ratingclass" 
+so you can use like : classname={`${styles.rating} ${ratingClass}`}
+
+ ex: classname = "card-content"
+so in this : classname = {styles["card-content"]}
+

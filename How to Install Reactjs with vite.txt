@@ -1,0 +1,37 @@
+How to Install Reactjs with vite 
+================================
+
+npm create vite@latest
+npm install 
+
+to check update : npx npm-check-updates 
+to update : npx npm-check-updates -u
+            npm install
+
+will use new package Manager 
+===========================
+bun -> bun -v
+       npm i -g bun
+
+to install react and react-dom
+=========================
+bun install react-dom@rc 
+bun install react@rc
+
+
+pnpm manager
+==============
+npm i -g pnpm
+
+
+
+There are various naming Convention :
+====================================
+camelCase , PascalCase , snake_case ,  kebabe-case
+
+JSX 
+====
+
+JSX is javascript XML. 
+
+

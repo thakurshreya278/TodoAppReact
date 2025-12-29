@@ -1,0 +1,24 @@
+import and export in react
+==========================
+
+export default Footer ;
+import footer from 'path'
+ you can import anywhere in component.
+only one default export in a file
+
+if it named export :
+export const App 
+it must be import like this :
+import {App} from 'path'
+
+Props
+=====
+React props (properties) facilates data transfer from parent to child components.
+Data flows unidirectionlallt,ensuinring a clear direction of information in React Applications.
+Props are immutable , meaning child componets cannot modify the data received from parents .
+Child compoments access props through their function parameter.
+You can also pass JSX as props to another component.
+
+
+ 
+

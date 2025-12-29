@@ -1,0 +1,18 @@
+UseEffect Hook in react for handling side effects :
+===================================================
+
+useEffect(()=>{
+your side effect code here
+
+  return () =>{// cleanup here optional
+};
+},
+[])   dependenies here
+
+1.Initial render : When the Components mounts,useEffect
+can run its effect function to perform operations like data fetching.
+
+2.Dependencies : The second argument ,an array of depnedendcues , which determines the side effect shoukd re-run. If any value in this array changes , the effect will re-run
+
+3.Cleanup : UseEffect can return a cleanup function to clean up after the effect ,such as unsubscribing from an event or clearing a timer.
+

@@ -1,0 +1,28 @@
+Styled componets :
+====================
+bun i styled-components
+
+it will be added in dependency we should make sure.
+
+
+const button = styled.button`color:grey ;`;
+
+const ButtonThapa = styled.button({
+ padding :"1.2rem 2.4rem",
+ border : "none",
+ fontSize:"1.6rem",
+ backgroundColor :`${rating>=8.5 ? "#7dcea0" : "#f7dc6f"}`,
+ color :"var(--btn-color)",
+ fontWeight : "bold",
+ cursor : "pointer"
+});
+
+
+const ratingClass = rating >= 8.5 ? styles.super_hit : styles.average;
+
+<ButtonThapa> Watch Now </ButtonThapa> 
+
+
+
+
+
